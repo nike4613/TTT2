@@ -1,5 +1,7 @@
 --- @ignore
 
+local TryT = LANG.TryTranslation
+
 CLGAMEMODESUBMENU.base = "base_gamemodesubmenu"
 
 CLGAMEMODESUBMENU.priority = 94
@@ -47,6 +49,21 @@ function CLGAMEMODESUBMENU:Populate(parent)
         label = "label_select_unique_model_per_round",
         serverConvar = "ttt2_select_unique_model_per_player",
         master = customModelsEnb,
+    })
+
+    form:MakeHelp({
+        label = "help_playercolor_mode",
+    })
+
+    form:MakeComboBox({
+        label = "label_playercolor_mode",
+        serverConvar = "ttt_playercolor_mode",
+        choices = {
+            { title = TryT("choice_playercolor_mode_0"), value = 0 },
+            { title = TryT("choice_playercolor_mode_1"), value = 1 },
+            { title = TryT("choice_playercolor_mode_2"), value = 2 },
+            { title = TryT("choice_playercolor_mode_3"), value = 3 },
+        },
     })
 
     local form2 = vgui.CreateTTT2Form(parent, "header_playermodels_selection")

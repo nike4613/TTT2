@@ -2479,7 +2479,7 @@ the changes you want for your server.
   <li>
     <p>
       Assign forced roles (those that were asked by some external code or addon).
-      There is also some extra logic to deal with the case where a player was assigned 
+      There is also some extra logic to deal with the case where a player was assigned
       multiple forced roles. This is not commonly used, but is included for completeness.
     </p>
   </li>
@@ -2844,3 +2844,17 @@ L.label_armor_block_clubdmg = "Enable armor blocking crowbar damage"
 -- 2025-03-10
 L.label_sprint_stamina_cooldown = "Stamina cooldown time"
 L.label_sprint_stamina_forwards_only = "Disallow sprinting backwards or laterally"
+
+-- 2026-12-31
+L.label_playercolor_mode = "Player color mode"
+L.choice_playercolor_mode_0 = "0: None"
+L.choice_playercolor_mode_1 = "1: Serious colors"
+L.choice_playercolor_mode_2 = "2: All colors"
+L.choice_playercolor_mode_3 = "3: Random RGB"
+
+L.help_playercolor_mode = [[
+Controls how player colors are chosen.
+- 0: The assigned player color is always white.
+- 1: Only colors from the 'serious' pallete are chosen. Each possible color is easily distinguishable from the others.
+- 2: All colors from the builtin pallete are chosen. Some of these might be hard to distinguish.
+- 3: Each player's color is chosen completely at random.]]
